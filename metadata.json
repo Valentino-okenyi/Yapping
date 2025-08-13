@@ -1,0 +1,5 @@
+
+{
+  "name": "Yapping",
+  "description": "A full-featured clone of the Discord frontend, designed to simulate a complete chat application experience with a mock backend. It showcases a complex UI with routing, state management, and simulated data fetching."
+}
